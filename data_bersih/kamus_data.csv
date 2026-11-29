@@ -1,0 +1,17 @@
+kolom,tipe,arti,dtype_pandas,nilai_kosong
+show_id,kategori (pengenal),ID unik judul,object,0
+type,kategori (nominal),Movie atau TV Show,object,0
+title,teks,Judul,object,0
+director,teks/kategori,Sutradara (banyak kosong),object,0
+cast,teks,Pemeran (banyak kosong),object,0
+country,kategori (multinilai),"Negara produksi, bisa lebih dari satu",object,0
+date_added,waktu,Tanggal ditambahkan ke Netflix,datetime64[ns],10
+release_year,angka (tahun),Tahun rilis asli,int64,0
+rating,kategori (ordinal),Klasifikasi usia,object,0
+duration,teks (mentah),Menit (Movie) atau jumlah season (TV Show),object,0
+listed_in,kategori (multinilai),Genre,object,0
+description,teks,Sinopsis,object,0
+year_added,waktu (turunan),Tahun dari date_added,Int64,10
+month_added,waktu (turunan),Bulan dari date_added,Int64,10
+duration_min,angka (turunan),Durasi Movie dalam menit,Int64,2676
+seasons,angka (turunan),Jumlah season TV Show,Int64,6131
