@@ -9,7 +9,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DATA = BASE_DIR / "data_bersih" / "netflix_bersih.csv"
 CHARTS = BASE_DIR / "grafik" / "grafik_final"
 
-st.set_page_config(page_title="Netflix Insights", page_icon="🎬", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(
+    page_title="Netflix Insights | Data Stories",
+    page_icon="🎬",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
 
 # ---------------------------------------------------------------
 # MODE SELECTOR
